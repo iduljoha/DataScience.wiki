@@ -20,8 +20,13 @@ Use Docker, Kubernetes, and CI/CD
 Ensure compliance (GDPR, HIPAA, etc.)
 Manage role-based access control
 # Required Skills:
-Programming: Python, SQL, Spark, Scala
-Data Science & AI: ML models, deep learning, TensorFlow/PyTorch
-Big Data Technologies: Hadoop, Kafka, Snowflake
-Cloud Platforms: AWS (S3, Redshift), Azure, GCP
-Data Engineering: ETL, data pipelines, API integrations
+**Programming:**
+>  Python, SQL, Spark, Scala
+### Data Science & AI:
+ > ML models, deep learning, TensorFlow/PyTorch
+**Big Data Technologies:**
+>  Hadoop, Kafka, Snowflake
+**Cloud Platforms: **
+> AWS (S3, Redshift), Azure, GCP
+**Data Engineering: **
+> ETL, data pipelines, API integrations
