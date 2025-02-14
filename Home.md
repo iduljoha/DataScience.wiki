@@ -21,7 +21,7 @@ Ensure compliance (GDPR, HIPAA, etc.)
 Manage role-based access control
 # Required Skills:
 
-**Programming:**
+Programming:
 
 >  Python, SQL, Spark, Scala
 
@@ -29,14 +29,14 @@ Manage role-based access control
 
  > ML models, deep learning, TensorFlow/PyTorch
 
-**Big Data Technologies:**
+Big Data Technologies:
 
 >  Hadoop, Kafka, Snowflake
 
-**Cloud Platforms: **
+Cloud Platforms: 
 
 > AWS (S3, Redshift), Azure, GCP
 
-**Data Engineering: **
+Data Engineering:
 
 > ETL, data pipelines, API integrations
